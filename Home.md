@@ -5,7 +5,10 @@ Welcome to the LoanRiskPredict wiki!
 一.［微额借款用户人品预测大赛］冠军解决方案
 http://share.pkbigdata.com/ID.16719/cash_bus
 
-二.金融赛注意问题
+二、git使用教程
+http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000
+
+三.金融赛注意问题
 金融赛问题
  
 1.贷款风险评估一个表有多个相同id怎么处理？
